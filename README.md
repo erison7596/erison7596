@@ -14,7 +14,7 @@
   > 
 > - 🌱  Atualmente estou aprofundando meus conhecimentos em **DevOps e Arquitetura**
   > 
-> - 🚀 Estudante de Engenharia de Software, 8° semestre.
+> - 🚀 Engenheiro de Software.
  </div>
  
 <div align="center"> 
